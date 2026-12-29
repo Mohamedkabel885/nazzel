@@ -6,6 +6,7 @@ import com.yausername.youtubedl_android.YoutubeDLRequest
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient
+import org.json.JSONObject
 import okhttp3.Request
 import java.io.File
 import java.io.IOException
@@ -175,6 +176,63 @@ object Downloader {
 
     private fun progressiveFormat(maxHeight: Int): String =
         if (maxHeight <= 0) "b" else "b[height<=$maxHeight]/b"
+
+    suspend fun search(ctx: Context, query: String, limit: Int = 20): List<SearchResult> =
+        withContext(Dispatchers.IO) {
+            ensureEngine(ctx)
+            val request = YoutubeDLRequest("ytsearch$limit:$query")
+            request.addOption("--flat-playlist")
+            request.addOption("--dump-json")
+            request.addOption("--no-warnings")
+            request.addOption("--ignore-errors")
+            val response = YoutubeDL.getInstance()
+                .execute(request, "search-" + System.currentTimeMillis())
+            val out = response.out ?: ""
+            val results = mutableListOf<SearchResult>()
+            for (raw in out.lineSequence()) {
+                val line = raw.trim()
+                if (!line.startsWith("{")) continue
+                try {
+                    val obj = JSONObject(line)
+                    val id = obj.optString("id")
+                    var url = obj.optString("webpage_url")
+                    if (url.isBlank()) url = obj.optString("url")
+                    if (!url.startsWith("http") && id.isNotBlank()) {
+                        url = "https://www.youtube.com/watch?v=$id"
+                    }
+                    if (url.isBlank()) continue
+                    var thumb: String? = null
+                    val thumbs = obj.optJSONArray("thumbnails")
+                    if (thumbs != null && thumbs.length() > 0) {
+                        thumb = thumbs.optJSONObject(thumbs.length() - 1)?.optString("url")
+                    }
+                    if (thumb.isNullOrBlank()) {
+                        thumb = obj.optString("thumbnail").takeIf { it.isNotBlank() }
+                    }
+                    val seconds = obj.optDouble("duration", 0.0)
+                    results.add(
+                        SearchResult(
+                            url = url,
+                            title = obj.optString("title"),
+                            channel = obj.optString("channel").ifBlank { obj.optString("uploader") },
+                            duration = formatDuration(seconds),
+                            thumbnail = thumb
+                        )
+                    )
+                } catch (ignored: Exception) {
+                }
+            }
+            results
+        }
+
+    private fun formatDuration(seconds: Double): String {
+        val total = seconds.toLong()
+        if (total <= 0) return ""
+        val h = total / 3600
+        val m = (total % 3600) / 60
+        val sec = total % 60
+        return if (h > 0) String.format("%d:%02d:%02d", h, m, sec) else String.format("%d:%02d", m, sec)
+    }
 
     private fun videoFormat(maxHeight: Int): String =
         if (maxHeight <= 0) {

@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">نزّل</string>
-    <string name="tagline">الصق لينك من يوتيوب، إنستجرام، تيك توك، إكس، فيسبوك، بينترست أو صورة مباشرة</string>
-    <string name="hint_link">اللينك</string>
-    <string name="paste">لصق</string>
+    <string name="tagline">حمّل الفيديو أو الصوت أو الصور من أي لينك</string>
+    <string name="hint_link">الصق اللينك هنا</string>
+    <string name="link_label">اللينك</string>
+    <string name="paste">لصق من الحافظة</string>
     <string name="clear">مسح</string>
     <string name="quality">الجودة</string>
-    <string name="btn_video">تحميل الفيديو</string>
+    <string name="q_best">أفضل جودة</string>
+    <string name="q_1080">1080p</string>
+    <string name="q_720">720p</string>
+    <string name="q_480">480p</string>
+    <string name="q_360">360p</string>
+    <string name="btn_video">فيديو</string>
     <string name="btn_audio">صوت فقط</string>
-    <string name="btn_images">تحميل صور</string>
+    <string name="btn_images">صور</string>
     <string name="platform_label">النوع: %1$s</string>
     <string name="no_link">لسه مفيش لينك</string>
     <string name="status_engine">بجهّز المحرك…</string>
@@ -23,4 +29,13 @@
     <string name="link_ready">اللينك رجع في الخانة، اختار فيديو أو صوت</string>
     <string name="need_link">الصق لينك الأول</string>
     <string name="clipboard_empty">مفيش لينك في الحافظة</string>
+    <string name="percent">%1$d%%</string>
+    <string name="search_hint">ابحث في يوتيوب</string>
+    <string name="search_action">بحث</string>
+    <string name="search_searching">بيدوّر…</string>
+    <string name="search_empty">مفيش نتائج للبحث ده. جرّب كلمات تانية.</string>
+    <string name="search_error">مش قادر أدوّر دلوقتي. اتأكد من الإنترنت وجرّب تاني.</string>
+    <string name="search_results">نتائج البحث</string>
+    <string name="thumbnail">صورة الفيديو</string>
+    <string name="search_need_query">اكتب كلمة للبحث</string>
 </resources>

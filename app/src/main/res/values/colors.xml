@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="brand">#0F766E</color>
-    <color name="brand_dark">#04322E</color>
-    <color name="brand_light">#A7F3EA</color>
+    <color name="black">#FF000000</color>
+    <color name="bg_deep">#FF0B0710</color>
+    <color name="surface_1">#FF0E0A14</color>
+    <color name="surface_2">#FF171120</color>
+    <color name="stroke">#FF2B2138</color>
+    <color name="purple">#FF8B5CF6</color>
+    <color name="purple_bright">#FFA855F7</color>
+    <color name="purple_dim">#FF3B2A63</color>
+    <color name="text_primary">#FFF6F4FB</color>
+    <color name="text_secondary">#FFA79FB5</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="ic_launcher_background">#0F766E</color>
+    <color name="ic_launcher_background">#FF0B0710</color>
 </resources>

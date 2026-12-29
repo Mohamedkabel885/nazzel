@@ -46,4 +46,11 @@ object LinkDetect {
     }
 
     fun looksLikeImage(url: String): Boolean = platform(url) == Platform.IMAGE
+
+    fun describe(url: String): String {
+        val p = platform(url)
+        if (p != Platform.OTHER) return p.label
+        val h = host(url).removePrefix("www.")
+        return if (h.isNotBlank()) "رابط عام · $h" else "رابط عام"
+    }
 }

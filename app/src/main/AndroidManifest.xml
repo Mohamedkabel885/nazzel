@@ -26,6 +26,7 @@
             android:name=".MainActivity"
             android:exported="true"
             android:launchMode="singleTask"
+            android:theme="@style/Theme.Nazzel.Splash"
             android:windowSoftInputMode="adjustResize">
 
             <intent-filter>

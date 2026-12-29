@@ -105,6 +105,12 @@ class DownloadService : Service() {
             low.contains("private") || low.contains("unavailable") || low.contains("removed") ||
                 low.contains("not available") -> "المحتوى مش متاح (خاص أو محذوف)."
             low.contains("http error 404") -> "الصفحة مش موجودة (404)."
+            low.contains("not available in your country") || low.contains("geo-restrict") ||
+                low.contains("geo restrict") || low.contains("blocked in your country") ||
+                low.contains("not available in this country") ->
+                "المحتوى ده نفسه مش متاح في البلد اللي انت متصل منها. الموقع هو اللي بيحظره، مش التطبيق."
+            low.contains("requested format is not available") ->
+                "الجودة اللي اخترتها مش متاحة للينك ده. جرّب «أفضل جودة»."
             low.contains("timed out") || low.contains("timeout") || low.contains("unable to resolve host") ||
                 low.contains("failed to connect") || low.contains("network") -> "مشكلة في الاتصال بالإنترنت."
             raw.isBlank() -> "فشل التحميل (${t.javaClass.simpleName})."
