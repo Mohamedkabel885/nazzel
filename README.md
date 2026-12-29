@@ -12,9 +12,9 @@
 
 ## التحميل
 
-أحدث نسخة: [nazzel-1.7.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.7.apk) — الإصدار 1.7 (8)، 54.5 ميجا تقريبًا، أندرويد 7 أو أحدث.
+أحدث نسخة: [nazzel-1.8.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.8.apk) — الإصدار 1.8 (9)، 58.3 ميجا تقريبًا (61,130,720 بايت)، أندرويد 7 أو أحدث. النسخة دي أكبر من 1.7 لأنها اتبنت بدون تصغير الحجم.
 
-النسخ اللي قبلها لسه موجودة: [nazzel-1.6.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.6.apk) و [nazzel-1.5.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.5.apk) و [nazzel-1.4.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.4.apk) و [nazzel-1.3.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.3.apk) و [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) و [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
+النسخ اللي قبلها لسه موجودة: [nazzel-1.7.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.7.apk) و [nazzel-1.6.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.6.apk) و [nazzel-1.5.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.5.apk) و [nazzel-1.4.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.4.apk) و [nazzel-1.3.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.3.apk) و [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) و [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
 
 ## البناء
 
@@ -46,4 +46,4 @@ gradle recordPaparazziDebug
 
 ## عن النسخة المرفوعة
 
-السورس المنشور هنا هو سورس 1.2. نسخة 1.7 المنشورة في نفس الريبو (versionCode 8) أحدث من الشجرة دي، وتغييراتها بتنزل مع دفعة السورس الجاية.
+السورس المنشور هنا هو سورس 1.2. نسخة 1.8 المنشورة في نفس الريبو (versionCode 9) أحدث من الشجرة دي، وتغييراتها بتنزل مع دفعة السورس الجاية.
