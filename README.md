@@ -12,9 +12,9 @@
 
 ## التحميل
 
-أحدث نسخة: [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) — 54 ميجا تقريبًا، أندرويد 7 أو أحدث.
+أحدث نسخة: [nazzel-1.3.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.3.apk) — الإصدار 1.3 (4)، 56.5 ميجا تقريبًا، أندرويد 7 أو أحدث.
 
-النسخ اللي قبلها لسه موجودة: [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
+النسخ اللي قبلها لسه موجودة: [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) و [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
 
 ## البناء
 
@@ -46,4 +46,4 @@ gradle recordPaparazziDebug
 
 ## عن النسخة المرفوعة
 
-السورس المنشور هنا هو سورس 1.2: نفس الإصدار اللي اتبنى منه الـ APK المنشور في نفس الريبو (versionName 1.2، versionCode 3)، ونفس الشجرة اللي فيها التصميم الأسود والبنفسجي وشرائح الجودة والبحث الداخلي.
+السورس المنشور هنا هو سورس 1.2. نسخة 1.3 المنشورة في نفس الريبو (versionCode 4) أحدث من الشجرة دي، وتغييراتها بتنزل مع دفعة السورس الجاية.
