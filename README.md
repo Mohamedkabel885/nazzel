@@ -12,7 +12,7 @@
 
 ## التحميل
 
-أحدث نسخة: [nazzel-1.9.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.9.apk) — الإصدار 1.9 (10)، 58.4 ميجا تقريبًا (61,224,483 بايت)، أندرويد 7 أو أحدث.
+أحدث نسخة: [nazzel-1.9.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.9.apk) — الإصدار 1.9.1 (11)، 58.3 ميجا تقريبًا (61,142,048 بايت)، أندرويد 7 أو أحدث.
 
 النسخ اللي قبلها لسه موجودة: [nazzel-1.8.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.8.apk) و [nazzel-1.7.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.7.apk) و [nazzel-1.6.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.6.apk) و [nazzel-1.5.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.5.apk) و [nazzel-1.4.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.4.apk) و [nazzel-1.3.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.3.apk) و [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) و [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
 
@@ -46,4 +46,4 @@ gradle recordPaparazziDebug
 
 ## عن النسخة المرفوعة
 
-السورس المنشور هنا هو سورس 1.2. نسخة 1.9 المنشورة في نفس الريبو (versionCode 10) أحدث من الشجرة دي، وتغييراتها بتنزل مع دفعة السورس الجاية.
+السورس المنشور هنا هو سورس 1.2. نسخة 1.9.1 المنشورة في نفس الريبو (versionCode 11) أحدث من الشجرة دي، وتغييراتها بتنزل مع دفعة السورس الجاية.
