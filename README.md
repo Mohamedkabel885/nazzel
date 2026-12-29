@@ -10,9 +10,9 @@
 
 ## التحميل
 
-أحدث نسخة: [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) — 54 ميجا تقريبًا، أندرويد 7 أو أحدث.
+أحدث نسخة: [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) — 54 ميجا تقريبًا، أندرويد 7 أو أحدث.
 
-النسخة اللي قبلها لسه موجودة: [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
+النسخ اللي قبلها لسه موجودة: [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
 
 ## البناء
 
