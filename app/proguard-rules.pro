@@ -1,0 +1,11 @@
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod, SourceFile, LineNumberTable
+-keep class com.yausername.** { *; }
+-keep class com.fasterxml.jackson.** { *; }
+-keepclassmembers class com.yausername.youtubedl_android.mapper.** { *; }
+-dontwarn com.fasterxml.jackson.**
+-dontwarn org.slf4j.**
+-dontwarn okhttp3.internal.platform.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.openjsse.**
+-keep class com.mohamedkabel.nazzel.** { *; }
