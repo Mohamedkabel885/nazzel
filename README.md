@@ -12,9 +12,9 @@
 
 ## التحميل
 
-أحدث نسخة: [nazzel-3.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-3.0.apk) — الإصدار 3.0 (13)، 61 ميجا تقريبًا (63,996,465 بايت)، أندرويد 7 أو أحدث.
+أحدث نسخة: [nazzel-3.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-3.1.apk) — الإصدار 3.1 (14)، 61.2 ميجا تقريبًا (64,132,669 بايت)، أندرويد 7 أو أحدث.
 
-النسخ اللي قبلها لسه موجودة: [nazzel-2.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-2.0.apk) و [nazzel-1.9.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.9.apk) (1.9.1) و [nazzel-1.8.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.8.apk) و [nazzel-1.7.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.7.apk) و [nazzel-1.6.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.6.apk) و [nazzel-1.5.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.5.apk) و [nazzel-1.4.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.4.apk) و [nazzel-1.3.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.3.apk) و [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) و [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
+النسخ اللي قبلها لسه موجودة: [nazzel-3.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-3.0.apk) و [nazzel-2.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-2.0.apk) و [nazzel-1.9.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.9.apk) (1.9.1) و [nazzel-1.8.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.8.apk) و [nazzel-1.7.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.7.apk) و [nazzel-1.6.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.6.apk) و [nazzel-1.5.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.5.apk) و [nazzel-1.4.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.4.apk) و [nazzel-1.3.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.3.apk) و [nazzel-1.2.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.2.apk) و [nazzel-1.1.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.1.apk) و [nazzel-1.0.apk](https://mohamedkabel885.github.io/nazzel/nazzel-1.0.apk).
 
 ## البناء
 
@@ -46,4 +46,4 @@ gradle recordPaparazziDebug
 
 ## عن النسخة المرفوعة
 
-السورس المنشور هنا هو سورس 1.2. نسخة 3.0 المنشورة في نفس الريبو (versionCode 13) أحدث من الشجرة دي، وتغييراتها بتنزل مع دفعة السورس الجاية.
+السورس المنشور هنا هو سورس 1.2. نسخة 3.1 المنشورة في نفس الريبو (versionCode 14) أحدث من الشجرة دي، وتغييراتها بتنزل مع دفعة السورس الجاية.
